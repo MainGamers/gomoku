@@ -1,0 +1,28 @@
+{
+  "name": "mgs-gomoku",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node sdk/pack.mjs",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "vue": "^3.5.34",
+    "vue-i18n": "^11.4.4",
+    "@heroicons/vue": "^2.2.0",
+    "@mgs/game-sdk": "file:./sdk"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^7.3.3",
+    "tailwindcss": "^3.4.17"
+  },
+  "description": "在 15×15 棋盘的交叉点轮流落子，黑方先行。横、竖或斜向连续五子及以上即可获胜。采用无禁手的自由规则。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MainGamers/gomoku.git"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
